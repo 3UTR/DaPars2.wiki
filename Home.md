@@ -1,7 +1,7 @@
 [![Github Release](https://img.shields.io/badge/release-v2.1-brightgreen)](https://github.com/3UTR/DaPars2)
 [![python Release](https://img.shields.io/badge/python-3.8-brightgreen)](https://www.python.org/downloads/)
 [![numpy Release](https://img.shields.io/badge/numpy-1.22-brightgreen)](https://numpy.org/)
-[![scipy Release](https://img.shields.io/badge/numpy-1.80-brightgreen)](https://scipy.org/)
+[![scipy Release](https://img.shields.io/badge/scipy-1.80-brightgreen)](https://scipy.org/)
 [![R Release](https://img.shields.io/badge/R-3.6.3-brightgreen)](https://cran.r-project.org/)
 
 # DaPars (v2.1)
