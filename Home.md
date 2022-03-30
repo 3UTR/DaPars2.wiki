@@ -88,8 +88,9 @@ The "chrList.txt" contains all chromosomes need to be analyzed. It can be extrac
 > cat hg38_3UTR_annotation.bed |cut -f1|sort|uniq > chrList.txt
 ```
 **If you want to analyze each chromosome separately to save time and memory, Run the following commands to perform DaPars2 analysis:
-> python Dapars2_Multi_Sample.py Dapars2_configure_file current_processing_chromosome
-
+```
+python Dapars2_Multi_Sample.py Dapars2_configure_file current_processing_chromosome
+```
 
 ### Output format
 Dapars2 will output a tab-delimited table contains at least 5 columns (as shown below). The first four columns are: Gene, fit_value, Predicted_Proximal_APA, Loci. And the additional columns represent PDUI values across samples.
