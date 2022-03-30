@@ -90,4 +90,15 @@ The "chrList.txt" contains all chromosomes need to be analyzed. It can be extrac
 
 
 ### Output format
-<img width="381" alt="image" src="https://user-images.githubusercontent.com/30954983/160786741-5a35b17d-b78b-4e85-8c82-d8fc0ced7ea9.png">
+Dapars2 will output a tab-delimited table contains at least 5 columns (as shown below). The first four columns are: Gene, fit_value, Predicted_Proximal_APA, Loci. And the additional columns represent PDUI values across samples.
+ 
+"Predicted_Proximal_APA" means predicted proximal Poly(A) site; "Loci" means the 3'UTR region of the transcript. 
+<img width="1212" alt="image" src="https://user-images.githubusercontent.com/30954983/160786995-56f524f3-0d2a-4fbf-aea5-b4dfb3f11ad1.png">
+
+
+## Release history
+DaPars2
+- DaPars2 v2.1 is released
+
+## Contact
+- Lei Li: lei.li.bioinfo@gmail.com
