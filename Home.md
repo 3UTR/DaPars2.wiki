@@ -87,7 +87,7 @@ The "chrList.txt" contains all chromosomes need to be analyzed. It can be extrac
 ```
 > cat hg38_3UTR_annotation.bed |cut -f1|sort|uniq > chrList.txt
 ```
-**If you want to analyze each chromosome separately to save time and memory, Run the following commands to perform DaPars2 analysis:
+**If you want to analyze each chromosome separately to save time and memory, Run the following commands to perform DaPars2 analysis:**
 ```
 python Dapars2_Multi_Sample.py Dapars2_configure_file current_processing_chromosome
 ```
