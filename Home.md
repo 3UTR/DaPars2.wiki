@@ -35,8 +35,9 @@ DaPars2 will use the extracted distal polyadenylation sites to infer the proxima
 ```
 ********************************************************************************************************************************************
 Run the following commands to generate region annotation analysis:
-> python DaPars_Extract_Anno.py -b hg38_wholeGene_annotation.bed -s hg38_refseq_IDmapping.txt -o hg38_3UTR_annotation.bed
-
+```
+python DaPars_Extract_Anno.py -b hg38_wholeGene_annotation.bed -s hg38_refseq_IDmapping.txt -o hg38_3UTR_annotation.bed
+```
 ### Step 2: Generate mapped reads files for all samples
 DaPars2 will use number of mapping reads for each samples to normalize library sizes. The output in this step will be used by step 3.
 
@@ -49,8 +50,9 @@ The first column is the wig file location and the second column is the correspon
 
 ### Step 3: Run DaPars2 (DaPars2_Multi_Sample_Multi_Chr.py)
 Dapars2 uses multiple threads, Please run the following commands to perform DaPar2 analysis.
-> python DaPars2_Multi_Sample_Multi_Chr.py Dapars2_configure_file chrList.txt
-
+```
+python DaPars2_Multi_Sample_Multi_Chr.py Dapars2_configure_file chrList.txt
+```
 The "Dapars2_configure_file" contains most of the parameter settings for running DaPars2.
 
 The format of a configure file is:
@@ -82,9 +84,9 @@ sequencing_depth_file=mapping_wig_location_with_depth.txt
 ```
 
 The "chrList.txt" contains all chromosomes need to be analyzed. It can be extracted from "hg38_3UTR_annotation.bed" generated in Step 2 using command below:
-
+```
 > cat hg38_3UTR_annotation.bed |cut -f1|sort|uniq > chrList.txt
-
+```
 **If you want to analyze each chromosome separately to save time and memory, Run the following commands to perform DaPars2 analysis:
 > python Dapars2_Multi_Sample.py Dapars2_configure_file current_processing_chromosome
 
