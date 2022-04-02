@@ -42,6 +42,8 @@ python DaPars_Extract_Anno.py -b hg38_wholeGene_annotation.bed -s hg38_refseq_ID
 DaPars2 will use number of mapping reads for each samples to normalize library sizes. The output in this step will be used by step 3.
 
 The format of the mapping reads file is:
+| wig | depth |
+| --- | --- |
 | wig/sample1.wig | 76485651 |
 | wig/sample2.wig | 57005615 |
 | wig/sample3.wig | 68960763 |
