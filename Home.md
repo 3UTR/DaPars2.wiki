@@ -100,6 +100,10 @@ Dapars2 will output a tab-delimited table contains at least 5 columns (as shown 
 "Predicted_Proximal_APA" means predicted proximal Poly(A) site; "Loci" means the 3'UTR region of the transcript. 
 <img width="1212" alt="image" src="https://user-images.githubusercontent.com/30954983/160786995-56f524f3-0d2a-4fbf-aea5-b4dfb3f11ad1.png">
 
+## Docker container
+We have built a docker image in name of "3aqtl_pipe" which includes the source codes of a pipeline for 3'aQTL mapping. The source codes of Dapars2 are also involved in this image. The "3aqtl_pipe" has been pushed to [Docker Hub](https://hub.docker.com/r/lilab123/3aqtl_pipe/tags).
+
+Users can use the [3'aQTL pipeline](https://github.com/Xu-Dong/3aQTL_pipe) after creating a container from "3aqtl_pipe" image.
 
 ## Release history
 DaPars2
