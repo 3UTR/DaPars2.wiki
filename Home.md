@@ -103,7 +103,8 @@ Dapars2 will output a tab-delimited table contains at least 5 columns (as shown 
 ## Docker container
 We have built a docker image in name of "3aqtl_pipe" which includes the source codes of a pipeline for 3'aQTL mapping. The source codes of Dapars2 are also involved in this image. The "3aqtl_pipe" has been pushed to [Docker Hub](https://hub.docker.com/r/lilab123/3aqtl_pipe/tags).
 
-Users can use the [3'aQTL pipeline](https://github.com/Xu-Dong/3aQTL_pipe) after creating a container from "3aqtl_pipe" image.
+Users can use the [3'aQTL pipeline](https://github.com/3UTR/3aQTL_pipe) after creating a container from "lilab123/3aqtl_pipe" image.
+
 
 ## Release history
 DaPars2
