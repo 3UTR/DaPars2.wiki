@@ -28,6 +28,11 @@ The dynamic usage of the 3’untranslated region (3’UTR) resulting from altern
 ### Step 1: Generate region annotation by DaPars_Extract_Anno.py
 DaPars2 will use the extracted distal polyadenylation sites to infer the proximal polyadenylation sites based on the alignment wiggle files of all samples. The output in this step will be used by step 3.
 
+Run the following commands to generate 3‘UTR region annotation:
+```
+python DaPars_Extract_Anno.py -b hg38_wholeGene_annotation.bed -s hg38_refseq_IDmapping.txt -o hg38_3UTR_annotation.bed
+```
+
 ```
 -h, --help                                             Show this help message and exit.
 -b GENE_BED_FILE, --bed=GENE_BED_FILE                  The gene model in BED format. The BED file can be downloaded from UCSC Table Browser.
@@ -35,10 +40,7 @@ DaPars2 will use the extracted distal polyadenylation sites to infer the proxima
 -o OUTPUT_FILE, --out-preifx=OUTPUT_FILE               The extracted annotation region will be stored into this file.
 ```
 ********************************************************************************************************************************************
-Run the following commands to generate region annotation analysis:
-```
-python DaPars_Extract_Anno.py -b hg38_wholeGene_annotation.bed -s hg38_refseq_IDmapping.txt -o hg38_3UTR_annotation.bed
-```
+
 ### Step 2: Generate mapped reads files for all samples
 DaPars2 will use number of mapping reads for each samples to normalize library sizes. The output in this step will be used by step 3.
 
