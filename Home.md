@@ -26,6 +26,19 @@ The dynamic usage of the 3’untranslated region (3’UTR) resulting from altern
 ## Usage
 
 ### Step 1: Generate region annotation by DaPars_Extract_Anno.py
+#### 1.1 Download reference gene annotation from [UCSC Table browser](https://genome.ucsc.edu/cgi-bin/hgTables)
+Gene 3'UTR regions can be extracted from reference gene annotation, any reference gene annotations available at UCSC table browser are supported by DaPars2. Follow the guide shown in the figure below to get the gene annotation and the ID mapping between RefSeq gene id and gene symbol.
+
+<img width="617" alt="image" src="https://user-images.githubusercontent.com/30954983/174078252-5bcfbf69-4c65-48bc-91c6-5c053e6e27c0.png">
+
+* choose species in box 1
+* choose reference genome version in box 2
+* select "Genes and Gene Predictions", NCBI RefSeq", and "RefSeq All" in box 3
+* choose "BED" in box 4
+* check "name" in box 5 and "name2" in box 6
+
+#### 1.2 Extract 3'UTR region from gene annotation
+
 DaPars2 will use the extracted distal polyadenylation sites to infer the proximal polyadenylation sites based on the alignment wiggle files of all samples. The output in this step will be used by step 3.
 
 Run the following commands to generate 3‘UTR region annotation:
@@ -52,6 +65,8 @@ The format of the mapping reads file is:
 | wig/sample3.wig | 68960763 |
 
 The first column is the wig file location and the second column is the corresponding mapped reads. The order of the samples in this file must be the same as the order of wig files in step 3.
+
+********************************************************************************************************************************************
 
 ### Step 3: Run DaPars2 (DaPars2_Multi_Sample_Multi_Chr.py)
 Dapars2 uses multiple threads, Please run the following commands to perform DaPar2 analysis.
