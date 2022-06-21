@@ -15,7 +15,7 @@ The dynamic usage of the 3’untranslated region (3’UTR) resulting from altern
 ## Input files and format
 **Dapars2 requires the following file formats as input:**
 
-**Critical:** <u>DaPars2 is not limited to one specific reference genome (e.g. hg38), but also open to other reference genomes (other versions or   species) depends on the one used in RNA-seq reads alignment.</u>
+
 | Format | Description | Example |
 | --- | --- | --- |
 | BED | a [BED12](https://genome.ucsc.edu/FAQ/FAQformat.html) file of gene models. It can be downloaded from [UCSC](https://genome.ucsc.edu/cgi-bin/hgTables) | hg38_wholeGene_annotation.bed |
