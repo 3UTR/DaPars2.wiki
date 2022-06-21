@@ -29,6 +29,8 @@ The dynamic usage of the 3’untranslated region (3’UTR) resulting from altern
 #### 1.1 Download reference gene annotation from [UCSC Table browser](https://genome.ucsc.edu/cgi-bin/hgTables)
 Gene 3'UTR regions can be extracted from reference gene annotation, any reference gene annotations available at UCSC table browser are supported by DaPars2. Follow the guide shown in the figure below to get the gene annotation and the ID mapping between RefSeq gene id and gene symbol.
 
+**NOTE:** <u>DaPars2 is not limited to human reference genome hg38, but also open to other human reference genomes and reference genomes of other species. If users choose other version of genomes, please replace the choosed species in **red box 1** and assembly version in **red box 2**. The important thing is, the reference genome annotation used should be consistent with the one used in generating RNA-seq bam files.</u>
+
 <img width="617" alt="image" src="https://user-images.githubusercontent.com/30954983/174078252-5bcfbf69-4c65-48bc-91c6-5c053e6e27c0.png">
 
 * choose species in box 1
